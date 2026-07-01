@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitFlow - Seu app fitness</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="shortcut icon"
+      href="./images/exercicio.png"
+      type="image/x-icon"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="header">
+        <a class="brand" href="#">
+          <span class="brand__mark">F</span>
+          <span class="brand__text">FitFlow</span>
+        </a>
+        <div class="header__actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Alternar modo escuro"
+            title="Alternar tema"
+          >
+            <span class="theme-toggle__icon">🌙</span>
+          </button>
+          <a class="button" href="#cta">Baixar agora</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero__content">
+            <p class="eyebrow">Seu app de rotina e treino</p>
+            <h1>O app perfeito para acompanhar sua vida fitness.</h1>
+            <p class="hero__text">
+              Planeje treinos, registre hábitos e acompanhe sua evolução com uma
+              experiência simples e elegante.
+            </p>
+          </div>
+
+          <div class="hero__visual">
+            <img
+              src="images/print_1.png"
+              alt="Visualização do aplicativo FitFlow"
+            />
+          </div>
+
+          <aside class="hero__highlights">
+            <ul>
+              <li>❤️ Saúde</li>
+              <li>🏃 Exercício</li>
+              <li>🤷‍♂️ Amigos</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section class="features" aria-label="Funcionalidades do app">
+          <article class="feature">
+            <div class="feature__media">
+              <img
+                src="images/print_2.png"
+                alt="Cadastro e acompanhamento de calorias"
+              />
+            </div>
+            <div class="feature__content">
+              <h2>Contagem de calorias</h2>
+              <p>
+                Organize suas refeições e acompanhe o quanto consome com
+                praticidade em cada dia.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature feature--reverse">
+            <div class="feature__media">
+              <img
+                src="images/print_3.png"
+                alt="Treinos e exercícios personalizados"
+              />
+            </div>
+            <div class="feature__content">
+              <h2>Exercícios específicos</h2>
+              <p>
+                Encontre planos para corrida, musculação e outras atividades,
+                tudo em um só lugar.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature">
+            <div class="feature__media">
+              <img src="images/print_4.png" alt="Compartilhamento com amigos" />
+            </div>
+            <div class="feature__content">
+              <h2>Compartilhamento com amigos</h2>
+              <p>
+                Motive-se junto com seus amigos e acompanhe os resultados de
+                quem você ama.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="cta" id="cta">
+          <a class="button button--large" href="#">Baixar gratuitamente</a>
+          <p>Totalmente gratuito</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Todos os direitos reservados</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
